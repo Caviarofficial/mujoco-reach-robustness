@@ -1,0 +1,20 @@
+{
+  "run_id": "stress-1001-action_delay",
+  "condition": "action_delay",
+  "seed": 1001,
+  "preset": "stress",
+  "result": {
+    "status": "completed",
+    "steps": 50,
+    "success": false,
+    "terminated": false,
+    "truncated": true,
+    "first_hit_step": null,
+    "first_hit_right_censored": true,
+    "final_error_m": 0.09123299310031811,
+    "failure_reason": "Target outside threshold at step 50"
+  },
+  "verified_against": "logs/stress-1001-action_delay.jsonl",
+  "frame_count": 51,
+  "fps": 25
+}

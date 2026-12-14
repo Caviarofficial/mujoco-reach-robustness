@@ -1,0 +1,20 @@
+{
+  "run_id": "formal-1000-action_delay",
+  "condition": "action_delay",
+  "seed": 1000,
+  "preset": "formal",
+  "result": {
+    "status": "completed",
+    "steps": 50,
+    "success": true,
+    "terminated": false,
+    "truncated": true,
+    "first_hit_step": 1,
+    "first_hit_right_censored": false,
+    "final_error_m": 0.0005232983756399729,
+    "failure_reason": null
+  },
+  "verified_against": "logs/formal-1000-action_delay.jsonl",
+  "frame_count": 51,
+  "fps": 25
+}

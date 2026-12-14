@@ -1,0 +1,3723 @@
+{
+  "schema_version": 1,
+  "preset": "stress",
+  "environment": "FetchReach-v4",
+  "versions": {
+    "python": "3.12.15",
+    "gymnasium": "1.4.0",
+    "gymnasium-robotics": "1.4.2",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5"
+  },
+  "settings": {
+    "gain": 8.0,
+    "noise_std": 0.02,
+    "delay_steps": 48,
+    "max_steps": 50,
+    "order_seed": 2186,
+    "noise_master_seed": 701754
+  },
+  "control_dt_s": 0.04,
+  "runs": [
+    {
+      "run_id": "stress-1000-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1000,
+      "init_state_id": "ac8ac92efad496e57a68a7d023fdf4b48b376b1045f3302e4bc9818cabd788b4",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1000",
+      "max_steps": 50,
+      "order": 0,
+      "initial_state": {
+        "goal_m": [
+          1.3482507391762777,
+          0.780253590900806,
+          0.5260064900639562
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 853234345,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "ac8ac92efad496e57a68a7d023fdf4b48b376b1045f3302e4bc9818cabd788b4",
+        "scene_hash": "ac8ac92efad496e57a68a7d023fdf4b48b376b1045f3302e4bc9818cabd788b4"
+      }
+    },
+    {
+      "run_id": "stress-1001-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1001,
+      "init_state_id": "6554bde078a0990d04b2597dba38ffa5160e67e97ad54fcca60687c7fba56ea3",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1001",
+      "max_steps": 50,
+      "order": 1,
+      "initial_state": {
+        "goal_m": [
+          1.375613496354744,
+          0.6038111771450067,
+          0.4410308239318589
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2897178400,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6554bde078a0990d04b2597dba38ffa5160e67e97ad54fcca60687c7fba56ea3",
+        "scene_hash": "6554bde078a0990d04b2597dba38ffa5160e67e97ad54fcca60687c7fba56ea3"
+      }
+    },
+    {
+      "run_id": "stress-1002-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1002,
+      "init_state_id": "970b25744a0ae01e68f9101df1d04fdb855233a2b3bdad7ee0c58c2ec86ea46b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1002",
+      "max_steps": 50,
+      "order": 2,
+      "initial_state": {
+        "goal_m": [
+          1.3060813656286936,
+          0.7062578381001913,
+          0.6090076459877373
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4221644371,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "970b25744a0ae01e68f9101df1d04fdb855233a2b3bdad7ee0c58c2ec86ea46b",
+        "scene_hash": "970b25744a0ae01e68f9101df1d04fdb855233a2b3bdad7ee0c58c2ec86ea46b"
+      }
+    },
+    {
+      "run_id": "stress-1003-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1003,
+      "init_state_id": "20e617352c76975eac084a32d9c0ea38e77d3353cfe90976cde83aefa3b949cd",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1003",
+      "max_steps": 50,
+      "order": 3,
+      "initial_state": {
+        "goal_m": [
+          1.2481622282643487,
+          0.6761127798645538,
+          0.5331277490239353
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2787312978,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "20e617352c76975eac084a32d9c0ea38e77d3353cfe90976cde83aefa3b949cd",
+        "scene_hash": "20e617352c76975eac084a32d9c0ea38e77d3353cfe90976cde83aefa3b949cd"
+      }
+    },
+    {
+      "run_id": "stress-1004-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1004,
+      "init_state_id": "c9d2eb87822cbb5b7585cda38c0e4fdfb91517b4ffc3acc63bfc110c42937ac1",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1004",
+      "max_steps": 50,
+      "order": 4,
+      "initial_state": {
+        "goal_m": [
+          1.1920991536059733,
+          0.6381464304371967,
+          0.42626716045685736
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1697348747,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c9d2eb87822cbb5b7585cda38c0e4fdfb91517b4ffc3acc63bfc110c42937ac1",
+        "scene_hash": "c9d2eb87822cbb5b7585cda38c0e4fdfb91517b4ffc3acc63bfc110c42937ac1"
+      }
+    },
+    {
+      "run_id": "stress-1005-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1005,
+      "init_state_id": "c8fea60a8b7fb2d3484c169d6d9dfd90d8ac4180e1fa914163721c89487c577a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1005",
+      "max_steps": 50,
+      "order": 5,
+      "initial_state": {
+        "goal_m": [
+          1.216500769704127,
+          0.8782696495154882,
+          0.47090915937761113
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3489672818,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c8fea60a8b7fb2d3484c169d6d9dfd90d8ac4180e1fa914163721c89487c577a",
+        "scene_hash": "c8fea60a8b7fb2d3484c169d6d9dfd90d8ac4180e1fa914163721c89487c577a"
+      }
+    },
+    {
+      "run_id": "stress-1006-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1006,
+      "init_state_id": "4b372fc4546ae27ca0fc03f5508ff0f6443e6332470fe676a17a4d51ab992ef9",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1006",
+      "max_steps": 50,
+      "order": 6,
+      "initial_state": {
+        "goal_m": [
+          1.292911447855606,
+          0.7793581199388036,
+          0.47407334069003265
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 899520368,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "4b372fc4546ae27ca0fc03f5508ff0f6443e6332470fe676a17a4d51ab992ef9",
+        "scene_hash": "4b372fc4546ae27ca0fc03f5508ff0f6443e6332470fe676a17a4d51ab992ef9"
+      }
+    },
+    {
+      "run_id": "stress-1007-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1007,
+      "init_state_id": "436d3ce57409af3d7a8a6266b375eb966e797dbeec8e824ae5a7cdbed08b520a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1007",
+      "max_steps": 50,
+      "order": 7,
+      "initial_state": {
+        "goal_m": [
+          1.2132024990220245,
+          0.8438951403522901,
+          0.5776025047428772
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 830552109,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "436d3ce57409af3d7a8a6266b375eb966e797dbeec8e824ae5a7cdbed08b520a",
+        "scene_hash": "436d3ce57409af3d7a8a6266b375eb966e797dbeec8e824ae5a7cdbed08b520a"
+      }
+    },
+    {
+      "run_id": "stress-1008-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1008,
+      "init_state_id": "7a0c95fdbe21cdb7045be0a94f8d1c0e64ca40de9cb07451903fdaa405ffb125",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1008",
+      "max_steps": 50,
+      "order": 8,
+      "initial_state": {
+        "goal_m": [
+          1.2420108425001444,
+          0.8430162611175409,
+          0.4499537996315525
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2865534022,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "7a0c95fdbe21cdb7045be0a94f8d1c0e64ca40de9cb07451903fdaa405ffb125",
+        "scene_hash": "7a0c95fdbe21cdb7045be0a94f8d1c0e64ca40de9cb07451903fdaa405ffb125"
+      }
+    },
+    {
+      "run_id": "stress-1009-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1009,
+      "init_state_id": "ed5f0793b0446902cf413c5ea460d2221d17b173558d74690117b8efcd9bc99a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1009",
+      "max_steps": 50,
+      "order": 9,
+      "initial_state": {
+        "goal_m": [
+          1.2087851563997907,
+          0.6971757131007656,
+          0.3996793894892394
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2185917592,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "ed5f0793b0446902cf413c5ea460d2221d17b173558d74690117b8efcd9bc99a",
+        "scene_hash": "ed5f0793b0446902cf413c5ea460d2221d17b173558d74690117b8efcd9bc99a"
+      }
+    },
+    {
+      "run_id": "stress-1010-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1010,
+      "init_state_id": "de9c39f64aedfff2021c3689c9d48fabb7d61c230621ea5f47be8a5670fb6921",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1010",
+      "max_steps": 50,
+      "order": 10,
+      "initial_state": {
+        "goal_m": [
+          1.2203327026722306,
+          0.7598427561699602,
+          0.6600269708013182
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2119658981,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "de9c39f64aedfff2021c3689c9d48fabb7d61c230621ea5f47be8a5670fb6921",
+        "scene_hash": "de9c39f64aedfff2021c3689c9d48fabb7d61c230621ea5f47be8a5670fb6921"
+      }
+    },
+    {
+      "run_id": "stress-1011-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1011,
+      "init_state_id": "8246456abec66f3b65f527dd6c5558e0e771dd5e6da1883b560ad6144342d199",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1011",
+      "max_steps": 50,
+      "order": 11,
+      "initial_state": {
+        "goal_m": [
+          1.2770724698888898,
+          0.7680980974517257,
+          0.4485039912634769
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2968595908,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8246456abec66f3b65f527dd6c5558e0e771dd5e6da1883b560ad6144342d199",
+        "scene_hash": "8246456abec66f3b65f527dd6c5558e0e771dd5e6da1883b560ad6144342d199"
+      }
+    },
+    {
+      "run_id": "stress-1012-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1012,
+      "init_state_id": "14f380c96aef7e978b1169ec142366fd84584154c8bb07df346ac3142194184e",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1012",
+      "max_steps": 50,
+      "order": 12,
+      "initial_state": {
+        "goal_m": [
+          1.2837311627649506,
+          0.8332950421123049,
+          0.45625487673338266
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1653983407,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "14f380c96aef7e978b1169ec142366fd84584154c8bb07df346ac3142194184e",
+        "scene_hash": "14f380c96aef7e978b1169ec142366fd84584154c8bb07df346ac3142194184e"
+      }
+    },
+    {
+      "run_id": "stress-1013-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1013,
+      "init_state_id": "e5ec16b584673ae5559745ad24ad68304c9505e3d544c63a3befbb0be127b8bf",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1013",
+      "max_steps": 50,
+      "order": 13,
+      "initial_state": {
+        "goal_m": [
+          1.430182892375615,
+          0.622794878271184,
+          0.5865218282563107
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3177021350,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "e5ec16b584673ae5559745ad24ad68304c9505e3d544c63a3befbb0be127b8bf",
+        "scene_hash": "e5ec16b584673ae5559745ad24ad68304c9505e3d544c63a3befbb0be127b8bf"
+      }
+    },
+    {
+      "run_id": "stress-1014-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1014,
+      "init_state_id": "aa438c2738e46d483006d1a6bf6f3e944b35d69a207664bcb996aed7820d438c",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1014",
+      "max_steps": 50,
+      "order": 14,
+      "initial_state": {
+        "goal_m": [
+          1.3224922182705987,
+          0.7748117283890316,
+          0.6541133929627919
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 692040122,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "aa438c2738e46d483006d1a6bf6f3e944b35d69a207664bcb996aed7820d438c",
+        "scene_hash": "aa438c2738e46d483006d1a6bf6f3e944b35d69a207664bcb996aed7820d438c"
+      }
+    },
+    {
+      "run_id": "stress-1015-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1015,
+      "init_state_id": "c1a5b3f661293a1b6401082a2ea28933415c1f1fb08a9adb01cd7beb75685129",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1015",
+      "max_steps": 50,
+      "order": 15,
+      "initial_state": {
+        "goal_m": [
+          1.2998058983539762,
+          0.7812213853811167,
+          0.5771154868126137
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4090195118,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c1a5b3f661293a1b6401082a2ea28933415c1f1fb08a9adb01cd7beb75685129",
+        "scene_hash": "c1a5b3f661293a1b6401082a2ea28933415c1f1fb08a9adb01cd7beb75685129"
+      }
+    },
+    {
+      "run_id": "stress-1016-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1016,
+      "init_state_id": "f77f209182313e4eabbdfae5a1bad6059dc7a64a8e42411491e045c6e2138591",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1016",
+      "max_steps": 50,
+      "order": 16,
+      "initial_state": {
+        "goal_m": [
+          1.2602324967974143,
+          0.7319092341272005,
+          0.4908111370326983
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3940047785,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "f77f209182313e4eabbdfae5a1bad6059dc7a64a8e42411491e045c6e2138591",
+        "scene_hash": "f77f209182313e4eabbdfae5a1bad6059dc7a64a8e42411491e045c6e2138591"
+      }
+    },
+    {
+      "run_id": "stress-1017-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1017,
+      "init_state_id": "d8571c7daccbc1e9fa4d9321a840b5e312714a8dc4f990f4fb2dc84134711069",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1017",
+      "max_steps": 50,
+      "order": 17,
+      "initial_state": {
+        "goal_m": [
+          1.4673405440768417,
+          0.8455005988890516,
+          0.6764977684904103
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2735586872,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "d8571c7daccbc1e9fa4d9321a840b5e312714a8dc4f990f4fb2dc84134711069",
+        "scene_hash": "d8571c7daccbc1e9fa4d9321a840b5e312714a8dc4f990f4fb2dc84134711069"
+      }
+    },
+    {
+      "run_id": "stress-1018-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1018,
+      "init_state_id": "9795f6cd5ecdd10fc37d2c24924b11f9de2a9c51d1bd8bc9c822a8577fea7fb5",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1018",
+      "max_steps": 50,
+      "order": 18,
+      "initial_state": {
+        "goal_m": [
+          1.3700276525403656,
+          0.7355887595074397,
+          0.646178117193188
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4181380173,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "9795f6cd5ecdd10fc37d2c24924b11f9de2a9c51d1bd8bc9c822a8577fea7fb5",
+        "scene_hash": "9795f6cd5ecdd10fc37d2c24924b11f9de2a9c51d1bd8bc9c822a8577fea7fb5"
+      }
+    },
+    {
+      "run_id": "stress-1019-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1019,
+      "init_state_id": "a3512aece5bc589b6f7437342f239f5d55efab8da018ccc908be688236062799",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1019",
+      "max_steps": 50,
+      "order": 19,
+      "initial_state": {
+        "goal_m": [
+          1.2569130753657363,
+          0.7178995511670241,
+          0.5247892001425443
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2708273739,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "a3512aece5bc589b6f7437342f239f5d55efab8da018ccc908be688236062799",
+        "scene_hash": "a3512aece5bc589b6f7437342f239f5d55efab8da018ccc908be688236062799"
+      }
+    },
+    {
+      "run_id": "stress-1020-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1020,
+      "init_state_id": "464acab25d0952497c7a42568eb2a7d51df951d06b505b4bad32cc7ee06c365a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1020",
+      "max_steps": 50,
+      "order": 20,
+      "initial_state": {
+        "goal_m": [
+          1.365445090682517,
+          0.6842036211853676,
+          0.40743178435887517
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3693910147,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "464acab25d0952497c7a42568eb2a7d51df951d06b505b4bad32cc7ee06c365a",
+        "scene_hash": "464acab25d0952497c7a42568eb2a7d51df951d06b505b4bad32cc7ee06c365a"
+      }
+    },
+    {
+      "run_id": "stress-1021-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1021,
+      "init_state_id": "82983ea4bace4cbe2b335c48b5e0e24481729c0cba1f0bbb01dee52eb58ee9b5",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1021",
+      "max_steps": 50,
+      "order": 21,
+      "initial_state": {
+        "goal_m": [
+          1.3041514605424958,
+          0.6233564606156097,
+          0.6821629635598017
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1664083510,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "82983ea4bace4cbe2b335c48b5e0e24481729c0cba1f0bbb01dee52eb58ee9b5",
+        "scene_hash": "82983ea4bace4cbe2b335c48b5e0e24481729c0cba1f0bbb01dee52eb58ee9b5"
+      }
+    },
+    {
+      "run_id": "stress-1022-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1022,
+      "init_state_id": "7563e9bbc35a3bf6ce9fde3556c385a188160d037ac1ad5d907a5a6a9e314ac2",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1022",
+      "max_steps": 50,
+      "order": 22,
+      "initial_state": {
+        "goal_m": [
+          1.1919930114110535,
+          0.8746260636157814,
+          0.5616682828011325
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1792954197,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "7563e9bbc35a3bf6ce9fde3556c385a188160d037ac1ad5d907a5a6a9e314ac2",
+        "scene_hash": "7563e9bbc35a3bf6ce9fde3556c385a188160d037ac1ad5d907a5a6a9e314ac2"
+      }
+    },
+    {
+      "run_id": "stress-1023-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1023,
+      "init_state_id": "83989676dd5bd6f7e10331ce8fa6bb8d0df360c2e7f356e0b9642f8445bff2c2",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1023",
+      "max_steps": 50,
+      "order": 23,
+      "initial_state": {
+        "goal_m": [
+          1.2934957417863167,
+          0.8708706573237102,
+          0.6576045362183887
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3675223385,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "83989676dd5bd6f7e10331ce8fa6bb8d0df360c2e7f356e0b9642f8445bff2c2",
+        "scene_hash": "83989676dd5bd6f7e10331ce8fa6bb8d0df360c2e7f356e0b9642f8445bff2c2"
+      }
+    },
+    {
+      "run_id": "stress-1024-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1024,
+      "init_state_id": "0bfe50bd6e66739dac2a43549f0951d4ea5171420931f4c0e13b8028ebcae0da",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1024",
+      "max_steps": 50,
+      "order": 24,
+      "initial_state": {
+        "goal_m": [
+          1.2885736085187298,
+          0.6766068798057925,
+          0.4958174951117671
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1722776059,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "0bfe50bd6e66739dac2a43549f0951d4ea5171420931f4c0e13b8028ebcae0da",
+        "scene_hash": "0bfe50bd6e66739dac2a43549f0951d4ea5171420931f4c0e13b8028ebcae0da"
+      }
+    },
+    {
+      "run_id": "stress-1025-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1025,
+      "init_state_id": "72bc68d228264f9c4c8b7b5a26b2edf66bdd5a3dd6b29c61360973f3cfd7240f",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1025",
+      "max_steps": 50,
+      "order": 25,
+      "initial_state": {
+        "goal_m": [
+          1.4381702277645734,
+          0.7878032852764734,
+          0.433367435439057
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3061540536,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "72bc68d228264f9c4c8b7b5a26b2edf66bdd5a3dd6b29c61360973f3cfd7240f",
+        "scene_hash": "72bc68d228264f9c4c8b7b5a26b2edf66bdd5a3dd6b29c61360973f3cfd7240f"
+      }
+    },
+    {
+      "run_id": "stress-1026-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1026,
+      "init_state_id": "bddb83dd049b1358fa22e78a89922806633cdbebe1344207bd022ce5f357722a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1026",
+      "max_steps": 50,
+      "order": 26,
+      "initial_state": {
+        "goal_m": [
+          1.2430561765550754,
+          0.7776362161691035,
+          0.4430949917095605
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1158837570,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "bddb83dd049b1358fa22e78a89922806633cdbebe1344207bd022ce5f357722a",
+        "scene_hash": "bddb83dd049b1358fa22e78a89922806633cdbebe1344207bd022ce5f357722a"
+      }
+    },
+    {
+      "run_id": "stress-1027-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1027,
+      "init_state_id": "34d60ff3dad5a8f7349dd325ed9a34cccea3555d9ac1050bef538dfa5593601d",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1027",
+      "max_steps": 50,
+      "order": 27,
+      "initial_state": {
+        "goal_m": [
+          1.2002273846170948,
+          0.7677447298220286,
+          0.5542725692000978
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2315314285,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "34d60ff3dad5a8f7349dd325ed9a34cccea3555d9ac1050bef538dfa5593601d",
+        "scene_hash": "34d60ff3dad5a8f7349dd325ed9a34cccea3555d9ac1050bef538dfa5593601d"
+      }
+    },
+    {
+      "run_id": "stress-1028-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1028,
+      "init_state_id": "8e7f03e44cbdf5b6acbf1add638f541eea0232eeb5283252fdb398903b4a0698",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1028",
+      "max_steps": 50,
+      "order": 28,
+      "initial_state": {
+        "goal_m": [
+          1.4366863413675655,
+          0.7149059698737966,
+          0.5873175995761699
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3977083290,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8e7f03e44cbdf5b6acbf1add638f541eea0232eeb5283252fdb398903b4a0698",
+        "scene_hash": "8e7f03e44cbdf5b6acbf1add638f541eea0232eeb5283252fdb398903b4a0698"
+      }
+    },
+    {
+      "run_id": "stress-1029-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1029,
+      "init_state_id": "206e5e004f890a90c881802f349bc5c51539d1858e1a533e7b66124c0742bc68",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1029",
+      "max_steps": 50,
+      "order": 29,
+      "initial_state": {
+        "goal_m": [
+          1.442868218681704,
+          0.8459818734991611,
+          0.3994829117172156
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3484064303,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "206e5e004f890a90c881802f349bc5c51539d1858e1a533e7b66124c0742bc68",
+        "scene_hash": "206e5e004f890a90c881802f349bc5c51539d1858e1a533e7b66124c0742bc68"
+      }
+    },
+    {
+      "run_id": "stress-1030-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1030,
+      "init_state_id": "8de75e1bab03d353a575eeee616f5fc26e826b5aff503cebfcceda9ef3bc58b2",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1030",
+      "max_steps": 50,
+      "order": 30,
+      "initial_state": {
+        "goal_m": [
+          1.2628944421233452,
+          0.6066571661654889,
+          0.6285696895841013
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2714650663,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8de75e1bab03d353a575eeee616f5fc26e826b5aff503cebfcceda9ef3bc58b2",
+        "scene_hash": "8de75e1bab03d353a575eeee616f5fc26e826b5aff503cebfcceda9ef3bc58b2"
+      }
+    },
+    {
+      "run_id": "stress-1031-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1031,
+      "init_state_id": "ba653f939e6d36de3e948a28c178353be4d370cfbb2b0205665ca4023613355e",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1031",
+      "max_steps": 50,
+      "order": 31,
+      "initial_state": {
+        "goal_m": [
+          1.3996050921216758,
+          0.8842481049505653,
+          0.5833703522691254
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1180989196,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "ba653f939e6d36de3e948a28c178353be4d370cfbb2b0205665ca4023613355e",
+        "scene_hash": "ba653f939e6d36de3e948a28c178353be4d370cfbb2b0205665ca4023613355e"
+      }
+    },
+    {
+      "run_id": "stress-1032-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1032,
+      "init_state_id": "9d399101cbc34f89c8599dd58cb51c7b43eb48d05b0d28c02d2ad5da90f88f2c",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1032",
+      "max_steps": 50,
+      "order": 32,
+      "initial_state": {
+        "goal_m": [
+          1.4551570196721957,
+          0.6695081664334779,
+          0.6836714445136871
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 305766967,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "9d399101cbc34f89c8599dd58cb51c7b43eb48d05b0d28c02d2ad5da90f88f2c",
+        "scene_hash": "9d399101cbc34f89c8599dd58cb51c7b43eb48d05b0d28c02d2ad5da90f88f2c"
+      }
+    },
+    {
+      "run_id": "stress-1033-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1033,
+      "init_state_id": "317266103e1d427a7792a567eb9595b62d9d3d6438673a628a33907d45bf4426",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1033",
+      "max_steps": 50,
+      "order": 33,
+      "initial_state": {
+        "goal_m": [
+          1.4402764559230348,
+          0.8610002883648328,
+          0.660922475559646
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1486726088,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "317266103e1d427a7792a567eb9595b62d9d3d6438673a628a33907d45bf4426",
+        "scene_hash": "317266103e1d427a7792a567eb9595b62d9d3d6438673a628a33907d45bf4426"
+      }
+    },
+    {
+      "run_id": "stress-1034-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1034,
+      "init_state_id": "752a4e3c2e925ca67a6d8ec2e38bcfcbfa9c16c11b5d4b7f511beeaa9e612720",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1034",
+      "max_steps": 50,
+      "order": 34,
+      "initial_state": {
+        "goal_m": [
+          1.4859134198377106,
+          0.6474324693661991,
+          0.40799678306321063
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3414419951,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "752a4e3c2e925ca67a6d8ec2e38bcfcbfa9c16c11b5d4b7f511beeaa9e612720",
+        "scene_hash": "752a4e3c2e925ca67a6d8ec2e38bcfcbfa9c16c11b5d4b7f511beeaa9e612720"
+      }
+    },
+    {
+      "run_id": "stress-1035-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1035,
+      "init_state_id": "9bae820af32e2364d54f2d75ca6a1f2a44a84a0c4050c2d0ac72c78b47975f69",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1035",
+      "max_steps": 50,
+      "order": 35,
+      "initial_state": {
+        "goal_m": [
+          1.2878021605470997,
+          0.7131411672097161,
+          0.6215428662998566
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2973493152,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "9bae820af32e2364d54f2d75ca6a1f2a44a84a0c4050c2d0ac72c78b47975f69",
+        "scene_hash": "9bae820af32e2364d54f2d75ca6a1f2a44a84a0c4050c2d0ac72c78b47975f69"
+      }
+    },
+    {
+      "run_id": "stress-1036-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1036,
+      "init_state_id": "8cc429694a0d77d43a7ea614b2e6e597df0cee7fcdad23bf5f930b7a89289a00",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1036",
+      "max_steps": 50,
+      "order": 36,
+      "initial_state": {
+        "goal_m": [
+          1.2800524612472848,
+          0.8393776377318242,
+          0.5337291299733752
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2601876548,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8cc429694a0d77d43a7ea614b2e6e597df0cee7fcdad23bf5f930b7a89289a00",
+        "scene_hash": "8cc429694a0d77d43a7ea614b2e6e597df0cee7fcdad23bf5f930b7a89289a00"
+      }
+    },
+    {
+      "run_id": "stress-1037-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1037,
+      "init_state_id": "c4a0b356d10c2ec967d3d7d3b87ab853991acc0938a21196a2c34f63532884c7",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1037",
+      "max_steps": 50,
+      "order": 37,
+      "initial_state": {
+        "goal_m": [
+          1.2885350446281387,
+          0.691818702602542,
+          0.5674331671381201
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1023217165,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c4a0b356d10c2ec967d3d7d3b87ab853991acc0938a21196a2c34f63532884c7",
+        "scene_hash": "c4a0b356d10c2ec967d3d7d3b87ab853991acc0938a21196a2c34f63532884c7"
+      }
+    },
+    {
+      "run_id": "stress-1038-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1038,
+      "init_state_id": "847efadabce8e7508eedbfa9e2c207bfe01467dd40dc76affe97bfb565834940",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1038",
+      "max_steps": 50,
+      "order": 38,
+      "initial_state": {
+        "goal_m": [
+          1.2898619585770372,
+          0.6286573754546316,
+          0.5028424316646883
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2555686806,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "847efadabce8e7508eedbfa9e2c207bfe01467dd40dc76affe97bfb565834940",
+        "scene_hash": "847efadabce8e7508eedbfa9e2c207bfe01467dd40dc76affe97bfb565834940"
+      }
+    },
+    {
+      "run_id": "stress-1039-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1039,
+      "init_state_id": "859a90d2ab55f73b357b6ee495b369ddd6687fad1c4a0f4da318872a28d8927f",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1039",
+      "max_steps": 50,
+      "order": 39,
+      "initial_state": {
+        "goal_m": [
+          1.4526318843860204,
+          0.7432873651107653,
+          0.5508922761384987
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1346316479,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "859a90d2ab55f73b357b6ee495b369ddd6687fad1c4a0f4da318872a28d8927f",
+        "scene_hash": "859a90d2ab55f73b357b6ee495b369ddd6687fad1c4a0f4da318872a28d8927f"
+      }
+    },
+    {
+      "run_id": "stress-1040-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1040,
+      "init_state_id": "fbf52af2b37ff7757e046b6c52d545fadbaf9ece90096b813b20fb193796642b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1040",
+      "max_steps": 50,
+      "order": 40,
+      "initial_state": {
+        "goal_m": [
+          1.4408920952352,
+          0.8336337231753006,
+          0.5982228970778536
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3921211995,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "fbf52af2b37ff7757e046b6c52d545fadbaf9ece90096b813b20fb193796642b",
+        "scene_hash": "fbf52af2b37ff7757e046b6c52d545fadbaf9ece90096b813b20fb193796642b"
+      }
+    },
+    {
+      "run_id": "stress-1041-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1041,
+      "init_state_id": "6cc7d9bce3cf0e2446b70be15ab357191dff73aa57d8f5cf8d4fd14be339bfab",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1041",
+      "max_steps": 50,
+      "order": 41,
+      "initial_state": {
+        "goal_m": [
+          1.462271637719398,
+          0.7195882029943231,
+          0.6498805074287815
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1749868007,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6cc7d9bce3cf0e2446b70be15ab357191dff73aa57d8f5cf8d4fd14be339bfab",
+        "scene_hash": "6cc7d9bce3cf0e2446b70be15ab357191dff73aa57d8f5cf8d4fd14be339bfab"
+      }
+    },
+    {
+      "run_id": "stress-1042-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1042,
+      "init_state_id": "5ad80014ffbd3c939b5f8984c6408b9419e53e42b6fd086cde0d35798cd15ace",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1042",
+      "max_steps": 50,
+      "order": 42,
+      "initial_state": {
+        "goal_m": [
+          1.2990575623314016,
+          0.7107636344509886,
+          0.557525049569866
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1521203674,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "5ad80014ffbd3c939b5f8984c6408b9419e53e42b6fd086cde0d35798cd15ace",
+        "scene_hash": "5ad80014ffbd3c939b5f8984c6408b9419e53e42b6fd086cde0d35798cd15ace"
+      }
+    },
+    {
+      "run_id": "stress-1043-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1043,
+      "init_state_id": "c153d1a7713fdc8940b5117badc5e3b97e1f82c477225725a354b7566f577f81",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1043",
+      "max_steps": 50,
+      "order": 43,
+      "initial_state": {
+        "goal_m": [
+          1.2420329966607668,
+          0.6297202817949417,
+          0.5041884018816929
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3025454931,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c153d1a7713fdc8940b5117badc5e3b97e1f82c477225725a354b7566f577f81",
+        "scene_hash": "c153d1a7713fdc8940b5117badc5e3b97e1f82c477225725a354b7566f577f81"
+      }
+    },
+    {
+      "run_id": "stress-1044-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1044,
+      "init_state_id": "e35409f914ed87492c09a2a7ffb3487c9a959852db1a0d02cde6f5dfd9d60363",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1044",
+      "max_steps": 50,
+      "order": 44,
+      "initial_state": {
+        "goal_m": [
+          1.1955461627778194,
+          0.8566413177155364,
+          0.3943419606803423
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4148442701,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "e35409f914ed87492c09a2a7ffb3487c9a959852db1a0d02cde6f5dfd9d60363",
+        "scene_hash": "e35409f914ed87492c09a2a7ffb3487c9a959852db1a0d02cde6f5dfd9d60363"
+      }
+    },
+    {
+      "run_id": "stress-1045-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1045,
+      "init_state_id": "90801d198a3ac044da0513f8e7b98c6e4ee99c606870d531a74805794262fcea",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1045",
+      "max_steps": 50,
+      "order": 45,
+      "initial_state": {
+        "goal_m": [
+          1.446377792167975,
+          0.689815794472035,
+          0.6005530411598892
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3427288192,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "90801d198a3ac044da0513f8e7b98c6e4ee99c606870d531a74805794262fcea",
+        "scene_hash": "90801d198a3ac044da0513f8e7b98c6e4ee99c606870d531a74805794262fcea"
+      }
+    },
+    {
+      "run_id": "stress-1046-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1046,
+      "init_state_id": "9e7ef31e1ea42a4ea6aaf4449a0e60a41c4b027f6726cfa57aa0608683c7950a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1046",
+      "max_steps": 50,
+      "order": 46,
+      "initial_state": {
+        "goal_m": [
+          1.2182089940679173,
+          0.843088958551161,
+          0.581215210407772
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1710648783,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "9e7ef31e1ea42a4ea6aaf4449a0e60a41c4b027f6726cfa57aa0608683c7950a",
+        "scene_hash": "9e7ef31e1ea42a4ea6aaf4449a0e60a41c4b027f6726cfa57aa0608683c7950a"
+      }
+    },
+    {
+      "run_id": "stress-1047-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1047,
+      "init_state_id": "5c505240c5f10702edb8ab7af67e6afd43aeb770c18326605d7b820baa83896c",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1047",
+      "max_steps": 50,
+      "order": 47,
+      "initial_state": {
+        "goal_m": [
+          1.357843975780884,
+          0.7266122416587684,
+          0.4834894230937617
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1884803536,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "5c505240c5f10702edb8ab7af67e6afd43aeb770c18326605d7b820baa83896c",
+        "scene_hash": "5c505240c5f10702edb8ab7af67e6afd43aeb770c18326605d7b820baa83896c"
+      }
+    },
+    {
+      "run_id": "stress-1048-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1048,
+      "init_state_id": "90645d43a637c07fe948d749684cf79ce04f99fb1ba89d6da18f9cc6d7114b5b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1048",
+      "max_steps": 50,
+      "order": 48,
+      "initial_state": {
+        "goal_m": [
+          1.4102985626147637,
+          0.6346396330347688,
+          0.6671771131210011
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3075508510,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "90645d43a637c07fe948d749684cf79ce04f99fb1ba89d6da18f9cc6d7114b5b",
+        "scene_hash": "90645d43a637c07fe948d749684cf79ce04f99fb1ba89d6da18f9cc6d7114b5b"
+      }
+    },
+    {
+      "run_id": "stress-1049-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1049,
+      "init_state_id": "dce161ac4b7c80ba2bf7b531efce60683ed02c1ab4e98f99c2a0d275e20ba007",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1049",
+      "max_steps": 50,
+      "order": 49,
+      "initial_state": {
+        "goal_m": [
+          1.2692873239030231,
+          0.763204962106873,
+          0.6180361267547667
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2238698054,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "dce161ac4b7c80ba2bf7b531efce60683ed02c1ab4e98f99c2a0d275e20ba007",
+        "scene_hash": "dce161ac4b7c80ba2bf7b531efce60683ed02c1ab4e98f99c2a0d275e20ba007"
+      }
+    },
+    {
+      "run_id": "stress-1050-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1050,
+      "init_state_id": "c394ea1e590020e0aaa805426d527c6cb19f282c265751d1b03d08623ea32030",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1050",
+      "max_steps": 50,
+      "order": 50,
+      "initial_state": {
+        "goal_m": [
+          1.3416936197112537,
+          0.688473350239682,
+          0.6835341206572488
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3894055335,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c394ea1e590020e0aaa805426d527c6cb19f282c265751d1b03d08623ea32030",
+        "scene_hash": "c394ea1e590020e0aaa805426d527c6cb19f282c265751d1b03d08623ea32030"
+      }
+    },
+    {
+      "run_id": "stress-1051-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1051,
+      "init_state_id": "d7e67d25841a236a204a1d5c5c055b3873cd7913f91b33837a27e1ecc88add0b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1051",
+      "max_steps": 50,
+      "order": 51,
+      "initial_state": {
+        "goal_m": [
+          1.4231600714235606,
+          0.658736419178986,
+          0.4431788085590497
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4035903284,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "d7e67d25841a236a204a1d5c5c055b3873cd7913f91b33837a27e1ecc88add0b",
+        "scene_hash": "d7e67d25841a236a204a1d5c5c055b3873cd7913f91b33837a27e1ecc88add0b"
+      }
+    },
+    {
+      "run_id": "stress-1052-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1052,
+      "init_state_id": "6b6eff963719703bb5f752c6bb195a7376c20a9125d82558a8b7f3ca50671136",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1052",
+      "max_steps": 50,
+      "order": 52,
+      "initial_state": {
+        "goal_m": [
+          1.276342383097301,
+          0.7436128220589348,
+          0.5096336328080796
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 64475655,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6b6eff963719703bb5f752c6bb195a7376c20a9125d82558a8b7f3ca50671136",
+        "scene_hash": "6b6eff963719703bb5f752c6bb195a7376c20a9125d82558a8b7f3ca50671136"
+      }
+    },
+    {
+      "run_id": "stress-1053-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1053,
+      "init_state_id": "190bab5ee4917ea909dcf5bbc1a74366d34e809ccc0c9678ddea1157f1400ef8",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1053",
+      "max_steps": 50,
+      "order": 53,
+      "initial_state": {
+        "goal_m": [
+          1.445426523451726,
+          0.6909543550614418,
+          0.6332411641281006
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 64563969,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "190bab5ee4917ea909dcf5bbc1a74366d34e809ccc0c9678ddea1157f1400ef8",
+        "scene_hash": "190bab5ee4917ea909dcf5bbc1a74366d34e809ccc0c9678ddea1157f1400ef8"
+      }
+    },
+    {
+      "run_id": "stress-1054-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1054,
+      "init_state_id": "fd10401b9ac41b3d843d08f8c1a7996e41ef2d5be62848c3801eff02e8cadcc5",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1054",
+      "max_steps": 50,
+      "order": 54,
+      "initial_state": {
+        "goal_m": [
+          1.1997445632228676,
+          0.8407334004835401,
+          0.5290714667233164
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1699786154,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "fd10401b9ac41b3d843d08f8c1a7996e41ef2d5be62848c3801eff02e8cadcc5",
+        "scene_hash": "fd10401b9ac41b3d843d08f8c1a7996e41ef2d5be62848c3801eff02e8cadcc5"
+      }
+    },
+    {
+      "run_id": "stress-1055-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1055,
+      "init_state_id": "fff22a58c5adf8a93affd5635c1fd409370fab8897be8ee14f66788c7e74609a",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1055",
+      "max_steps": 50,
+      "order": 55,
+      "initial_state": {
+        "goal_m": [
+          1.4311245991490475,
+          0.6261405649337082,
+          0.5597310504984844
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 394442706,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "fff22a58c5adf8a93affd5635c1fd409370fab8897be8ee14f66788c7e74609a",
+        "scene_hash": "fff22a58c5adf8a93affd5635c1fd409370fab8897be8ee14f66788c7e74609a"
+      }
+    },
+    {
+      "run_id": "stress-1056-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1056,
+      "init_state_id": "a50a2f8361165f241b6b2939c1a81953ee8d2e0734ff23f05e801ff31f299998",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1056",
+      "max_steps": 50,
+      "order": 56,
+      "initial_state": {
+        "goal_m": [
+          1.468369656524172,
+          0.6358862584919951,
+          0.5228951269457737
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4011086792,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "a50a2f8361165f241b6b2939c1a81953ee8d2e0734ff23f05e801ff31f299998",
+        "scene_hash": "a50a2f8361165f241b6b2939c1a81953ee8d2e0734ff23f05e801ff31f299998"
+      }
+    },
+    {
+      "run_id": "stress-1057-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1057,
+      "init_state_id": "cf878848c72ca722696f30a8c05b0afa4e9ce65fa74a9b6ac9b493d0ec167416",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1057",
+      "max_steps": 50,
+      "order": 57,
+      "initial_state": {
+        "goal_m": [
+          1.3115592923857713,
+          0.7459514237572575,
+          0.4827865249192031
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 376250371,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "cf878848c72ca722696f30a8c05b0afa4e9ce65fa74a9b6ac9b493d0ec167416",
+        "scene_hash": "cf878848c72ca722696f30a8c05b0afa4e9ce65fa74a9b6ac9b493d0ec167416"
+      }
+    },
+    {
+      "run_id": "stress-1058-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1058,
+      "init_state_id": "1b98cb696203eaffb805b513bab19e5aa730476f65a1a55d719941080054cd35",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1058",
+      "max_steps": 50,
+      "order": 58,
+      "initial_state": {
+        "goal_m": [
+          1.2049525362221747,
+          0.6465634006482038,
+          0.5271867397942049
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2693043844,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "1b98cb696203eaffb805b513bab19e5aa730476f65a1a55d719941080054cd35",
+        "scene_hash": "1b98cb696203eaffb805b513bab19e5aa730476f65a1a55d719941080054cd35"
+      }
+    },
+    {
+      "run_id": "stress-1059-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1059,
+      "init_state_id": "0bf6d9aad41143e0fb335e7d4ed7996c82f01671a08dd9341f0bbde96956dac7",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1059",
+      "max_steps": 50,
+      "order": 59,
+      "initial_state": {
+        "goal_m": [
+          1.3270508427408776,
+          0.6969073806472953,
+          0.5145872985982507
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 272482521,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "0bf6d9aad41143e0fb335e7d4ed7996c82f01671a08dd9341f0bbde96956dac7",
+        "scene_hash": "0bf6d9aad41143e0fb335e7d4ed7996c82f01671a08dd9341f0bbde96956dac7"
+      }
+    },
+    {
+      "run_id": "stress-1060-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1060,
+      "init_state_id": "8f95ca197edcbb2218848fbbd314d1abb6921ab985765a83937e2cec467e7968",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1060",
+      "max_steps": 50,
+      "order": 60,
+      "initial_state": {
+        "goal_m": [
+          1.4871863067233708,
+          0.6251487254648962,
+          0.6622433577771445
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 516807387,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8f95ca197edcbb2218848fbbd314d1abb6921ab985765a83937e2cec467e7968",
+        "scene_hash": "8f95ca197edcbb2218848fbbd314d1abb6921ab985765a83937e2cec467e7968"
+      }
+    },
+    {
+      "run_id": "stress-1061-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1061,
+      "init_state_id": "58e32c1199417dd5972e9b4b3ba1acf0b1e06e932af8271d3648790d0dcf14a9",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1061",
+      "max_steps": 50,
+      "order": 61,
+      "initial_state": {
+        "goal_m": [
+          1.376499291137105,
+          0.7639875616383804,
+          0.47399410464674135
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 728682800,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "58e32c1199417dd5972e9b4b3ba1acf0b1e06e932af8271d3648790d0dcf14a9",
+        "scene_hash": "58e32c1199417dd5972e9b4b3ba1acf0b1e06e932af8271d3648790d0dcf14a9"
+      }
+    },
+    {
+      "run_id": "stress-1062-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1062,
+      "init_state_id": "ba03542d005efe0bed37bec2dc522ee9da787b4f0b860298fa8abfa06ceacdc2",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1062",
+      "max_steps": 50,
+      "order": 62,
+      "initial_state": {
+        "goal_m": [
+          1.387799688606483,
+          0.6513959054961487,
+          0.6140100773331733
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 979332063,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "ba03542d005efe0bed37bec2dc522ee9da787b4f0b860298fa8abfa06ceacdc2",
+        "scene_hash": "ba03542d005efe0bed37bec2dc522ee9da787b4f0b860298fa8abfa06ceacdc2"
+      }
+    },
+    {
+      "run_id": "stress-1063-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1063,
+      "init_state_id": "1cfb4038d7cc3463be241aa4cd8d95bac032012075fcda445c453c8b8bebb240",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1063",
+      "max_steps": 50,
+      "order": 63,
+      "initial_state": {
+        "goal_m": [
+          1.4804921024330135,
+          0.8401069831928959,
+          0.47427525306080104
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1789875835,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "1cfb4038d7cc3463be241aa4cd8d95bac032012075fcda445c453c8b8bebb240",
+        "scene_hash": "1cfb4038d7cc3463be241aa4cd8d95bac032012075fcda445c453c8b8bebb240"
+      }
+    },
+    {
+      "run_id": "stress-1064-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1064,
+      "init_state_id": "26eaff150970ba5ca94b2e1fac8365df70e25c0573350c20a1c42463a66862d7",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1064",
+      "max_steps": 50,
+      "order": 64,
+      "initial_state": {
+        "goal_m": [
+          1.269254185271433,
+          0.7285260793459291,
+          0.42750906623210316
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1521425408,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "26eaff150970ba5ca94b2e1fac8365df70e25c0573350c20a1c42463a66862d7",
+        "scene_hash": "26eaff150970ba5ca94b2e1fac8365df70e25c0573350c20a1c42463a66862d7"
+      }
+    },
+    {
+      "run_id": "stress-1065-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1065,
+      "init_state_id": "6ab07b680788e2719fa092431538b89a3087596e640d86cf577e93b767fbb2d1",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1065",
+      "max_steps": 50,
+      "order": 65,
+      "initial_state": {
+        "goal_m": [
+          1.4911722355489507,
+          0.6601202824556253,
+          0.638469517221195
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2568208387,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6ab07b680788e2719fa092431538b89a3087596e640d86cf577e93b767fbb2d1",
+        "scene_hash": "6ab07b680788e2719fa092431538b89a3087596e640d86cf577e93b767fbb2d1"
+      }
+    },
+    {
+      "run_id": "stress-1066-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1066,
+      "init_state_id": "6145a83f2565ddff4df721a34968fda640d4a617293864924e351d3ea07dfce0",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1066",
+      "max_steps": 50,
+      "order": 66,
+      "initial_state": {
+        "goal_m": [
+          1.316593491517968,
+          0.7979642824679728,
+          0.392780037111958
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4041288712,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6145a83f2565ddff4df721a34968fda640d4a617293864924e351d3ea07dfce0",
+        "scene_hash": "6145a83f2565ddff4df721a34968fda640d4a617293864924e351d3ea07dfce0"
+      }
+    },
+    {
+      "run_id": "stress-1067-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1067,
+      "init_state_id": "88952733900b127395c5ca3353859238ffbcc6a28c207105103feedc3d1dab4d",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1067",
+      "max_steps": 50,
+      "order": 67,
+      "initial_state": {
+        "goal_m": [
+          1.4682982980561838,
+          0.8849298580718739,
+          0.386242248032016
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3812439819,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "88952733900b127395c5ca3353859238ffbcc6a28c207105103feedc3d1dab4d",
+        "scene_hash": "88952733900b127395c5ca3353859238ffbcc6a28c207105103feedc3d1dab4d"
+      }
+    },
+    {
+      "run_id": "stress-1068-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1068,
+      "init_state_id": "7abe0a027c7506bc752b953c10aedc9d9a1ba79f561bb0480be879fda6c31888",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1068",
+      "max_steps": 50,
+      "order": 68,
+      "initial_state": {
+        "goal_m": [
+          1.4360757833189481,
+          0.829388833882422,
+          0.4352051313850367
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2078113198,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "7abe0a027c7506bc752b953c10aedc9d9a1ba79f561bb0480be879fda6c31888",
+        "scene_hash": "7abe0a027c7506bc752b953c10aedc9d9a1ba79f561bb0480be879fda6c31888"
+      }
+    },
+    {
+      "run_id": "stress-1069-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1069,
+      "init_state_id": "5756186025f9d52bcd27d2e6c63dd819bf335f4227108f1264e1bd569f8733fb",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1069",
+      "max_steps": 50,
+      "order": 69,
+      "initial_state": {
+        "goal_m": [
+          1.4903066314922226,
+          0.8757922197879263,
+          0.4322397625191481
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2034187457,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "5756186025f9d52bcd27d2e6c63dd819bf335f4227108f1264e1bd569f8733fb",
+        "scene_hash": "5756186025f9d52bcd27d2e6c63dd819bf335f4227108f1264e1bd569f8733fb"
+      }
+    },
+    {
+      "run_id": "stress-1070-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1070,
+      "init_state_id": "c5c450d1a7e988287944d6468c3fd578b710b4f22a35cb4aa5f3dbd378a146a3",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1070",
+      "max_steps": 50,
+      "order": 70,
+      "initial_state": {
+        "goal_m": [
+          1.2589546140162124,
+          0.8921073096955022,
+          0.41393658850802356
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2255426250,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c5c450d1a7e988287944d6468c3fd578b710b4f22a35cb4aa5f3dbd378a146a3",
+        "scene_hash": "c5c450d1a7e988287944d6468c3fd578b710b4f22a35cb4aa5f3dbd378a146a3"
+      }
+    },
+    {
+      "run_id": "stress-1071-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1071,
+      "init_state_id": "561b1bc196394c3e0451f0ce921193ef76cc9c1bcadb0cd086453f2aa2b18e4b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1071",
+      "max_steps": 50,
+      "order": 71,
+      "initial_state": {
+        "goal_m": [
+          1.264246680337275,
+          0.8611366598165886,
+          0.4544687204255379
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 448541764,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "561b1bc196394c3e0451f0ce921193ef76cc9c1bcadb0cd086453f2aa2b18e4b",
+        "scene_hash": "561b1bc196394c3e0451f0ce921193ef76cc9c1bcadb0cd086453f2aa2b18e4b"
+      }
+    },
+    {
+      "run_id": "stress-1072-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1072,
+      "init_state_id": "1d79bfb2e63ed8cfe8626ef7e8423f0d2ea623f5288377cde9c6900ef90d7fba",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1072",
+      "max_steps": 50,
+      "order": 72,
+      "initial_state": {
+        "goal_m": [
+          1.3474608736449194,
+          0.8042290029415153,
+          0.6508547769733618
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1977527058,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "1d79bfb2e63ed8cfe8626ef7e8423f0d2ea623f5288377cde9c6900ef90d7fba",
+        "scene_hash": "1d79bfb2e63ed8cfe8626ef7e8423f0d2ea623f5288377cde9c6900ef90d7fba"
+      }
+    },
+    {
+      "run_id": "stress-1073-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1073,
+      "init_state_id": "dcb38c0f7f0ca3f48864618e736024a876ef8ce2671fd7b125236e0c8443e6d6",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1073",
+      "max_steps": 50,
+      "order": 73,
+      "initial_state": {
+        "goal_m": [
+          1.2891676400650498,
+          0.8767922706983851,
+          0.5647360416633684
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4112307118,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "dcb38c0f7f0ca3f48864618e736024a876ef8ce2671fd7b125236e0c8443e6d6",
+        "scene_hash": "dcb38c0f7f0ca3f48864618e736024a876ef8ce2671fd7b125236e0c8443e6d6"
+      }
+    },
+    {
+      "run_id": "stress-1074-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1074,
+      "init_state_id": "2f3d8df9949fb713f56418e11df9b3023fc3ccf0b82221b16b6dc84be47f39d7",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1074",
+      "max_steps": 50,
+      "order": 74,
+      "initial_state": {
+        "goal_m": [
+          1.4917992245792995,
+          0.705840233838627,
+          0.6810058767004894
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 382836988,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "2f3d8df9949fb713f56418e11df9b3023fc3ccf0b82221b16b6dc84be47f39d7",
+        "scene_hash": "2f3d8df9949fb713f56418e11df9b3023fc3ccf0b82221b16b6dc84be47f39d7"
+      }
+    },
+    {
+      "run_id": "stress-1075-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1075,
+      "init_state_id": "b76759492eb73b818f285ab91e10bf01a21b3280ca07139357bc9d667eefa9ed",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1075",
+      "max_steps": 50,
+      "order": 75,
+      "initial_state": {
+        "goal_m": [
+          1.4280408207276187,
+          0.8910985633326501,
+          0.4238677880525522
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 109766817,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "b76759492eb73b818f285ab91e10bf01a21b3280ca07139357bc9d667eefa9ed",
+        "scene_hash": "b76759492eb73b818f285ab91e10bf01a21b3280ca07139357bc9d667eefa9ed"
+      }
+    },
+    {
+      "run_id": "stress-1076-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1076,
+      "init_state_id": "524059762cce228a7a3b4a1331f75c5c203582851109802db75051f60a604003",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1076",
+      "max_steps": 50,
+      "order": 76,
+      "initial_state": {
+        "goal_m": [
+          1.3027555968030067,
+          0.6646534258336679,
+          0.6375601574150666
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1379851642,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "524059762cce228a7a3b4a1331f75c5c203582851109802db75051f60a604003",
+        "scene_hash": "524059762cce228a7a3b4a1331f75c5c203582851109802db75051f60a604003"
+      }
+    },
+    {
+      "run_id": "stress-1077-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1077,
+      "init_state_id": "e171b32272d316df26570c9b53aad578ce13eda399b6c0f942a02d7b72d423a4",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1077",
+      "max_steps": 50,
+      "order": 77,
+      "initial_state": {
+        "goal_m": [
+          1.4688082558164444,
+          0.6156980298453238,
+          0.45414699939514047
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3680820575,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "e171b32272d316df26570c9b53aad578ce13eda399b6c0f942a02d7b72d423a4",
+        "scene_hash": "e171b32272d316df26570c9b53aad578ce13eda399b6c0f942a02d7b72d423a4"
+      }
+    },
+    {
+      "run_id": "stress-1078-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1078,
+      "init_state_id": "51234ebc5785519c3117ddf97092813a30eb4d4c8ea4d614d6f6ddaac3fcb085",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1078",
+      "max_steps": 50,
+      "order": 78,
+      "initial_state": {
+        "goal_m": [
+          1.4602233930435882,
+          0.6462204259848654,
+          0.4193188241339425
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2963641881,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "51234ebc5785519c3117ddf97092813a30eb4d4c8ea4d614d6f6ddaac3fcb085",
+        "scene_hash": "51234ebc5785519c3117ddf97092813a30eb4d4c8ea4d614d6f6ddaac3fcb085"
+      }
+    },
+    {
+      "run_id": "stress-1079-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1079,
+      "init_state_id": "e4c0d6b0c5ba727e70fd9ee733611d497c0a50c35f204d8cae323f514d89522b",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1079",
+      "max_steps": 50,
+      "order": 79,
+      "initial_state": {
+        "goal_m": [
+          1.4743523021087728,
+          0.8788749361123923,
+          0.6743673762158309
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4015457978,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "e4c0d6b0c5ba727e70fd9ee733611d497c0a50c35f204d8cae323f514d89522b",
+        "scene_hash": "e4c0d6b0c5ba727e70fd9ee733611d497c0a50c35f204d8cae323f514d89522b"
+      }
+    },
+    {
+      "run_id": "stress-1080-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1080,
+      "init_state_id": "8c0fdb1161e196379f8b2d8856753d3092e1ce73a98539bac48514e84c59ad2c",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1080",
+      "max_steps": 50,
+      "order": 80,
+      "initial_state": {
+        "goal_m": [
+          1.4638926312773248,
+          0.855645629273613,
+          0.5522709031274025
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 432574818,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "8c0fdb1161e196379f8b2d8856753d3092e1ce73a98539bac48514e84c59ad2c",
+        "scene_hash": "8c0fdb1161e196379f8b2d8856753d3092e1ce73a98539bac48514e84c59ad2c"
+      }
+    },
+    {
+      "run_id": "stress-1081-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1081,
+      "init_state_id": "184ee0335cb18d3c91746f8bda942cc2a3c748c5f9b15edb875447f3fcb3ac86",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1081",
+      "max_steps": 50,
+      "order": 81,
+      "initial_state": {
+        "goal_m": [
+          1.3254298954694768,
+          0.8781309372626523,
+          0.48540083271730206
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 236441232,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "184ee0335cb18d3c91746f8bda942cc2a3c748c5f9b15edb875447f3fcb3ac86",
+        "scene_hash": "184ee0335cb18d3c91746f8bda942cc2a3c748c5f9b15edb875447f3fcb3ac86"
+      }
+    },
+    {
+      "run_id": "stress-1082-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1082,
+      "init_state_id": "18d1c77c14c3a20f304fab3b9ddfc39f1a1632b857fad2a46e2b818a5a6b2f53",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1082",
+      "max_steps": 50,
+      "order": 82,
+      "initial_state": {
+        "goal_m": [
+          1.4002105903081108,
+          0.7030903864779495,
+          0.4965220198728539
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2938805288,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "18d1c77c14c3a20f304fab3b9ddfc39f1a1632b857fad2a46e2b818a5a6b2f53",
+        "scene_hash": "18d1c77c14c3a20f304fab3b9ddfc39f1a1632b857fad2a46e2b818a5a6b2f53"
+      }
+    },
+    {
+      "run_id": "stress-1083-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1083,
+      "init_state_id": "e697574111ddbbe397e3aa68ba366d10cf8891bc6ff186d1b0bb81106baf3e4d",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1083",
+      "max_steps": 50,
+      "order": 83,
+      "initial_state": {
+        "goal_m": [
+          1.3130225105129896,
+          0.843441818913854,
+          0.4011579312757705
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3252743149,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "e697574111ddbbe397e3aa68ba366d10cf8891bc6ff186d1b0bb81106baf3e4d",
+        "scene_hash": "e697574111ddbbe397e3aa68ba366d10cf8891bc6ff186d1b0bb81106baf3e4d"
+      }
+    },
+    {
+      "run_id": "stress-1084-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1084,
+      "init_state_id": "3aafabdd7e810360bb8cdcc1b394cb975ff1bab4cc140777ca48741c6a25102d",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1084",
+      "max_steps": 50,
+      "order": 84,
+      "initial_state": {
+        "goal_m": [
+          1.4444106934299852,
+          0.6148334350752417,
+          0.5918245521892658
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3219291548,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "3aafabdd7e810360bb8cdcc1b394cb975ff1bab4cc140777ca48741c6a25102d",
+        "scene_hash": "3aafabdd7e810360bb8cdcc1b394cb975ff1bab4cc140777ca48741c6a25102d"
+      }
+    },
+    {
+      "run_id": "stress-1085-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1085,
+      "init_state_id": "a7b3ba8aabcb2928638cdd3c45a1a7b804a0af5b3d8d6612cf6acf46ca111049",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1085",
+      "max_steps": 50,
+      "order": 85,
+      "initial_state": {
+        "goal_m": [
+          1.4473439311788687,
+          0.7363068549889844,
+          0.5985979801650989
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3679213427,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "a7b3ba8aabcb2928638cdd3c45a1a7b804a0af5b3d8d6612cf6acf46ca111049",
+        "scene_hash": "a7b3ba8aabcb2928638cdd3c45a1a7b804a0af5b3d8d6612cf6acf46ca111049"
+      }
+    },
+    {
+      "run_id": "stress-1086-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1086,
+      "init_state_id": "6c453b82b570ccc7b6b5cee24586c35a0595fda097fdf08e62c844cd3cd08776",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1086",
+      "max_steps": 50,
+      "order": 86,
+      "initial_state": {
+        "goal_m": [
+          1.4420309347394056,
+          0.6439701179584612,
+          0.6234944895948225
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1111268777,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "6c453b82b570ccc7b6b5cee24586c35a0595fda097fdf08e62c844cd3cd08776",
+        "scene_hash": "6c453b82b570ccc7b6b5cee24586c35a0595fda097fdf08e62c844cd3cd08776"
+      }
+    },
+    {
+      "run_id": "stress-1087-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1087,
+      "init_state_id": "afb26a87ed53a60377fc8ec0069a231bb70fc0c75436cc04a1537ab8f304b6f6",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1087",
+      "max_steps": 50,
+      "order": 87,
+      "initial_state": {
+        "goal_m": [
+          1.3374693794776762,
+          0.6198609249927123,
+          0.5121334771503607
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1613347190,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "afb26a87ed53a60377fc8ec0069a231bb70fc0c75436cc04a1537ab8f304b6f6",
+        "scene_hash": "afb26a87ed53a60377fc8ec0069a231bb70fc0c75436cc04a1537ab8f304b6f6"
+      }
+    },
+    {
+      "run_id": "stress-1088-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1088,
+      "init_state_id": "2f59682680e551445cb87169559a3f82a1935efb41ea90c644087b6a8bec29ce",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1088",
+      "max_steps": 50,
+      "order": 88,
+      "initial_state": {
+        "goal_m": [
+          1.3621951860695858,
+          0.6107825819283236,
+          0.6452920768706667
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3575968903,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "2f59682680e551445cb87169559a3f82a1935efb41ea90c644087b6a8bec29ce",
+        "scene_hash": "2f59682680e551445cb87169559a3f82a1935efb41ea90c644087b6a8bec29ce"
+      }
+    },
+    {
+      "run_id": "stress-1089-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1089,
+      "init_state_id": "b0bc0f816aed62635cef4115f080ad4ac96b7ef86331e4ea3e4119d3831ec6b8",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1089",
+      "max_steps": 50,
+      "order": 89,
+      "initial_state": {
+        "goal_m": [
+          1.2211173951074634,
+          0.8374553114443991,
+          0.5638804806151048
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 25484014,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "b0bc0f816aed62635cef4115f080ad4ac96b7ef86331e4ea3e4119d3831ec6b8",
+        "scene_hash": "b0bc0f816aed62635cef4115f080ad4ac96b7ef86331e4ea3e4119d3831ec6b8"
+      }
+    },
+    {
+      "run_id": "stress-1090-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1090,
+      "init_state_id": "2c894468fa0858095c41ff797eaf91f927fae70f872b36e5a1062df630fa7e53",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1090",
+      "max_steps": 50,
+      "order": 90,
+      "initial_state": {
+        "goal_m": [
+          1.3949198522594148,
+          0.6504981227673144,
+          0.4847602716716125
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 70058007,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "2c894468fa0858095c41ff797eaf91f927fae70f872b36e5a1062df630fa7e53",
+        "scene_hash": "2c894468fa0858095c41ff797eaf91f927fae70f872b36e5a1062df630fa7e53"
+      }
+    },
+    {
+      "run_id": "stress-1091-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1091,
+      "init_state_id": "844042a7d286f2f4823c242cf7bd330e203ee9ba255ae146432f39bf47fd5e56",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1091",
+      "max_steps": 50,
+      "order": 91,
+      "initial_state": {
+        "goal_m": [
+          1.2149209196190314,
+          0.6453907602397763,
+          0.5459731967797952
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4027801601,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "844042a7d286f2f4823c242cf7bd330e203ee9ba255ae146432f39bf47fd5e56",
+        "scene_hash": "844042a7d286f2f4823c242cf7bd330e203ee9ba255ae146432f39bf47fd5e56"
+      }
+    },
+    {
+      "run_id": "stress-1092-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1092,
+      "init_state_id": "dbb952328ece4f1dadf8e19ee4a6010445902c9bc81f9be45c0c9aaac8396841",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1092",
+      "max_steps": 50,
+      "order": 92,
+      "initial_state": {
+        "goal_m": [
+          1.1979004561435036,
+          0.714920840543757,
+          0.49723978760191917
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1997312066,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "dbb952328ece4f1dadf8e19ee4a6010445902c9bc81f9be45c0c9aaac8396841",
+        "scene_hash": "dbb952328ece4f1dadf8e19ee4a6010445902c9bc81f9be45c0c9aaac8396841"
+      }
+    },
+    {
+      "run_id": "stress-1093-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1093,
+      "init_state_id": "0149d4c3e137b9f97857adb0b24b52be00c9f01f44b3ca62926ac909357c404e",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1093",
+      "max_steps": 50,
+      "order": 93,
+      "initial_state": {
+        "goal_m": [
+          1.4160149694580215,
+          0.7610531417846038,
+          0.6147499197196592
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1916870914,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "0149d4c3e137b9f97857adb0b24b52be00c9f01f44b3ca62926ac909357c404e",
+        "scene_hash": "0149d4c3e137b9f97857adb0b24b52be00c9f01f44b3ca62926ac909357c404e"
+      }
+    },
+    {
+      "run_id": "stress-1094-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1094,
+      "init_state_id": "3254429524eb8b073ef11aeeda0564d348e851689656d7f3bf57787ee33323e9",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1094",
+      "max_steps": 50,
+      "order": 94,
+      "initial_state": {
+        "goal_m": [
+          1.4112080324261302,
+          0.6644507281560345,
+          0.43614039519045966
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 3640463330,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "3254429524eb8b073ef11aeeda0564d348e851689656d7f3bf57787ee33323e9",
+        "scene_hash": "3254429524eb8b073ef11aeeda0564d348e851689656d7f3bf57787ee33323e9"
+      }
+    },
+    {
+      "run_id": "stress-1095-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1095,
+      "init_state_id": "2fe2e5d8e4808d6618f50b488bc53a089e842788742ba8fca1cc93f5df165523",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1095",
+      "max_steps": 50,
+      "order": 95,
+      "initial_state": {
+        "goal_m": [
+          1.3298993764019853,
+          0.6888114543123752,
+          0.4790401148252112
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 2487401522,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "2fe2e5d8e4808d6618f50b488bc53a089e842788742ba8fca1cc93f5df165523",
+        "scene_hash": "2fe2e5d8e4808d6618f50b488bc53a089e842788742ba8fca1cc93f5df165523"
+      }
+    },
+    {
+      "run_id": "stress-1096-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1096,
+      "init_state_id": "222c3577a24212c9c70f9129838c12805c1610f4c95b741d1d7c02530c74db19",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1096",
+      "max_steps": 50,
+      "order": 96,
+      "initial_state": {
+        "goal_m": [
+          1.4805199641673776,
+          0.8673928398801024,
+          0.4575635981790851
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1238186660,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "222c3577a24212c9c70f9129838c12805c1610f4c95b741d1d7c02530c74db19",
+        "scene_hash": "222c3577a24212c9c70f9129838c12805c1610f4c95b741d1d7c02530c74db19"
+      }
+    },
+    {
+      "run_id": "stress-1097-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1097,
+      "init_state_id": "c6ca26435fe19453a896a856837cfdf44fede672cbe3cd3c7b6567f405d42220",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1097",
+      "max_steps": 50,
+      "order": 97,
+      "initial_state": {
+        "goal_m": [
+          1.330223963929492,
+          0.7546560265929454,
+          0.4581659778388617
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 4279676949,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "c6ca26435fe19453a896a856837cfdf44fede672cbe3cd3c7b6567f405d42220",
+        "scene_hash": "c6ca26435fe19453a896a856837cfdf44fede672cbe3cd3c7b6567f405d42220"
+      }
+    },
+    {
+      "run_id": "stress-1098-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1098,
+      "init_state_id": "643538df5aeda901764d716ce03f1fc485ea6d04726731172e122f1a2abba0de",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1098",
+      "max_steps": 50,
+      "order": 98,
+      "initial_state": {
+        "goal_m": [
+          1.3473441701523268,
+          0.7114846102542913,
+          0.6589571358347772
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1820904121,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "643538df5aeda901764d716ce03f1fc485ea6d04726731172e122f1a2abba0de",
+        "scene_hash": "643538df5aeda901764d716ce03f1fc485ea6d04726731172e122f1a2abba0de"
+      }
+    },
+    {
+      "run_id": "stress-1099-action_delay",
+      "benchmark": "FetchReach-v4",
+      "task_id": "fetch-reach",
+      "seed": 1099,
+      "init_state_id": "804243d589cafd70eeb547b79e2565f7678d0faf1f9b79dee6881d147c4f82db",
+      "condition_id": "action_delay",
+      "cohort": "action_delay",
+      "pair_id": "seed-1099",
+      "max_steps": 50,
+      "order": 99,
+      "initial_state": {
+        "goal_m": [
+          1.2092166901971064,
+          0.7632715514381829,
+          0.5545702328236393
+        ],
+        "position_m": [
+          1.3418347547406786,
+          0.7491010325721887,
+          0.5347251820102394
+        ]
+      },
+      "noise_seed": 1178300754,
+      "noise_std_m": 0.0,
+      "delay_steps": 48,
+      "protocol": {
+        "benchmark_version": "gymnasium-robotics-1.4.2",
+        "simulator_version": "mujoco-3.3.7",
+        "strategy_version": "proportional-v1-gain-8",
+        "observation_schema": "fetch-goal-position-v1",
+        "action_schema": "fetch-cartesian-4d-v1",
+        "scoring_rule": "final-info-is-success-at-step-50",
+        "base_scene_hash": "804243d589cafd70eeb547b79e2565f7678d0faf1f9b79dee6881d147c4f82db",
+        "scene_hash": "804243d589cafd70eeb547b79e2565f7678d0faf1f9b79dee6881d147c4f82db"
+      }
+    }
+  ]
+}
